@@ -6,6 +6,10 @@ Fett ist eine clientseitige Minecraft-Mod für Fabric, die deinen Minecraft-Allt
 
 [Downloads und Releases](https://github.com/fettamstiel/Fett/releases) · [Fehler melden](https://github.com/fettamstiel/Fett/issues)
 
+## Vorschau
+
+![Fett – Hauptmenü](vorschau.webp)
+
 ## Funktionen
 
 | Funktion | Beschreibung |
