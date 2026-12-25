@@ -8,12 +8,13 @@ Eine kleine Fabric-Mod mit praktischen Tools für deinen Minecraft-Alltag auf op
 
 ## Funktionen
 
-- Break Protection & Item Manager
-- Hand Transformer
+- Break Protection & Item Lock
+- Item Manager & Hand Transformer
 - Job Tracker
 - Inventory Widget & Rarity Highlighting
-- Market API & Auction API
+- Market API, Auction API & Merchant API
 - Inventar- und Kistenwert
+- Geschwindigkeitsanzeige
 
 ## Installation
 
