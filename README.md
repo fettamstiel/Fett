@@ -2,7 +2,7 @@
 
 **Dein Helfer für OPSUCHT.**
 
-Fett ist eine clientseitige Minecraft-Mod für Fabric, die deinen Minecraft-Alltag mit praktischen Tools und aktuellen Preisinformationen erleichtert.
+Fett ist eine Minecraft-Mod für Fabric, die deinen Minecraft-Alltag mit praktischen Tools und aktuellen Preisinformationen erleichtert.
 
 [Downloads und Releases](https://github.com/fettamstiel/Fett/releases) · [Fehler melden](https://github.com/fettamstiel/Fett/issues)
 
