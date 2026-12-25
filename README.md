@@ -1,8 +1,6 @@
 # Fett
 
-**Dein Helfer für OPSUCHT.**
-
-Eine kleine clientseitige Fabric-Mod mit praktischen Tools für deinen Minecraft-Alltag.
+Eine kleine Fabric-Mod mit praktischen Tools für deinen Minecraft-Alltag auf opsucht.net.
 
 [Download](https://github.com/fettamstiel/Fett/releases) · [Fehler melden](https://github.com/fettamstiel/Fett/issues)
 
@@ -22,7 +20,7 @@ Eine kleine clientseitige Fabric-Mod mit praktischen Tools für deinen Minecraft
 **Voraussetzungen:** Minecraft 26.3, Fabric Loader ab 0.20.1, Fabric API und Java 25.
 
 1. `Fett.jar` unter [Releases](https://github.com/fettamstiel/Fett/releases) herunterladen.
-2. Die JAR und Fabric API in den `mods`-Ordner legen. Alte FettKit-JAR vorher entfernen.
+2. Die JAR und Fabric API in den `mods`-Ordner legen.
 3. Minecraft starten und `/fett` eingeben.
 
 ---
