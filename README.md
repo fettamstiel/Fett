@@ -27,7 +27,7 @@ Eine kleine Fabric-Mod mit praktischen Tools für deinen Minecraft-Alltag auf op
 
 ## Updates
 
-Ab Version 1.2.0 prüft Fett beim Spielstart und bei jedem `/fett` automatisch auf neue Versionen. Updates können direkt im Menü heruntergeladen und installiert werden.
+Halte Fett ganz einfach über das integrierte Update System auf dem neuesten Stand.
 
 Alle Updates werden durch eine digitale Signatur und eine Integritätsprüfung abgesichert. Nach der Installation ist ein Neustart erforderlich.
 
