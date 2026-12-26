@@ -4,7 +4,7 @@ Eine kleine Fabric-Mod mit praktischen Tools für deinen Minecraft-Alltag auf op
 
 [Download](https://github.com/fettamstiel/Fett/releases) · [Fehler melden](https://github.com/fettamstiel/Fett/issues)
 
-![Fett – Hauptmenü](vorschau.webp)
+![Fett – Hauptmenü](https://github.com/fettamstiel/Fett/raw/main/vorschau.webp)
 
 ## Funktionen
 
@@ -15,6 +15,7 @@ Eine kleine Fabric-Mod mit praktischen Tools für deinen Minecraft-Alltag auf op
 - Market API, Auction API & Merchant API
 - Inventar- und Kistenwert
 - Geschwindigkeitsanzeige
+- Integriertes Update-System
 
 ## Installation
 
@@ -23,6 +24,12 @@ Eine kleine Fabric-Mod mit praktischen Tools für deinen Minecraft-Alltag auf op
 1. `Fett.jar` unter [Releases](https://github.com/fettamstiel/Fett/releases) herunterladen.
 2. Die JAR und Fabric API in den `mods`-Ordner legen.
 3. Minecraft starten und `/fett` eingeben.
+
+## Updates
+
+Ab Version 1.2.0 prüft Fett beim Spielstart und bei jedem `/fett` automatisch auf neue Versionen. Updates können direkt im Menü heruntergeladen und installiert werden.
+
+Alle Updates werden durch eine digitale Signatur und eine Integritätsprüfung abgesichert. Nach der Installation ist ein Neustart erforderlich.
 
 ---
 
